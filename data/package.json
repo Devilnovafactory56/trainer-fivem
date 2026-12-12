@@ -1,0 +1,15 @@
+{
+  "build": "3w45-10cef2",
+  "stack": [
+    "java",
+    "csharp",
+    "typescript"
+  ],
+  "flags": {
+    "core": false,
+    "utils": false,
+    "misc": true
+  },
+  "revision": 289,
+  "rev": "7pp6-6686"
+}
