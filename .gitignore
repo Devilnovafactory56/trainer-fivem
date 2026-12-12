@@ -1,0 +1,7 @@
+# 3w45-10cef2
+*.class
+node_modules/
+Thumbs.db
+dist/
+*.log
+# wznr-b21d
